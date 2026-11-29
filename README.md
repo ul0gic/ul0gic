@@ -13,7 +13,7 @@
 Designing secure systems, breaking them to find the gaps, and building full stack tools to close them. Operating from network layer to application layer.
 
 <div align="center">
-<img src="https://ul0gic-gh.devteam-203.workers.dev/focus?v=2" width="850" alt="Core Focus"/>
+<img src="https://ul0gic-gh.devteam-203.workers.dev/focus?v=3" width="850" alt="Core Focus"/>
 </div>
 
 <div align="center">
